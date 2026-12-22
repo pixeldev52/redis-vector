@@ -62,3 +62,4 @@ Write down your embedding dimension and distance metric in the repo README befor
 Redis is a trademark of Redis Ltd. Redis Vector here refers to the vector indexing and search capability built into Redis, and this page is an independent write up, not affiliated with or endorsed by Redis Ltd.
 
 <!-- m:9d2a42b41c -->
+
